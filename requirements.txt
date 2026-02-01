@@ -1,0 +1,12 @@
+tensorflow==2.20.0
+dvc
+mlflow==3.8.1
+numpy
+python-box==6.0.2
+pyYAML
+tqdm
+ensure==1.0.4
+joblib
+types-PyYAML
+scipy
+Flask
